@@ -3,88 +3,166 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ayoub Fire</title>
+<title>Clean Good</title>
 
 <style>
 body{
 margin:0;
-font-family:Arial,sans-serif;
-background:#111;
+background:#111827;
 color:white;
-text-align:center;
+font-family:Arial,sans-serif;
 }
 
 header{
-background:#ff6a00;
+background:#0f172a;
 padding:20px;
-font-size:30px;
-font-weight:bold;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+margin:0;
+color:#00d4ff;
+}
+
+header p{
+font-size:18px;
+}
+
+.menu{
+background:#1e293b;
+padding:15px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
 }
 
 .hero{
 padding:60px 20px;
+text-align:center;
 }
 
-button{
-background:#ff6a00;
-color:white;
-border:none;
-padding:15px 35px;
+.hero h2{
+font-size:36px;
+}
+
+.hero p{
 font-size:20px;
-border-radius:12px;
-cursor:pointer;
+max-width:700px;
+margin:auto;
 }
 
-button:hover{
-background:#ff8c33;
+.button{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#00d4ff;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
 }
 
-.section{
-padding:30px;
+.features{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:40px;
 }
 
 .card{
-background:#222;
+background:#1e293b;
+width:280px;
 margin:15px;
 padding:20px;
 border-radius:15px;
 }
+
+footer{
+background:#0f172a;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
 </style>
 
 </head>
+
 <body>
 
 <header>
-🔥 AYOUB FIRE
+
+<h1>Clean Good</h1>
+
+<p>الموقع الرسمي للعبة</p>
+
 </header>
 
-<div class="hero">
-<h1>مرحبًا بك في الموقع الرسمي</h1>
-<p>استعد لخوض معارك ملحمية.</p>
+<div class="menu">
 
-<button onclick="alert('اللعبة ما زالت قيد التطوير')">
-تحميل اللعبة
-</button>
+<a href="#">الرئيسية</a>
+
+<a class="button" href="files/CleanGood.apk" download>
+⬇ تحميل اللعبة
+</a>
+<a href="#">الأخبار</a>
+
+<a href="#">معرض الصور</a>
+
 </div>
 
-<div class="section">
+<section class="hero">
+
+<h2>مرحباً بك في عالم Clean Good</h2>
+
+<p>
+
+استكشف المدن وأنجز المهمات وقم بقيادة السيارات داخل عالم مفتوح مليء بالمغامرات.
+
+</p>
+
+<a class="button" href="#">تحميل اللعبة</a>
+
+</section>
+
+<section class="features">
 
 <div class="card">
-<h2>📰 آخر الأخبار</h2>
-<p>نعمل على أول إصدار Alpha.</p>
+
+<h2>🌍 عالم مفتوح</h2>
+
+<p>استكشف المدن والجبال والطرق.</p>
+
 </div>
 
 <div class="card">
-<h2>🎮 مميزات اللعبة</h2>
-<p>أسلحة - أعداء - خرائط - سيارات - أصدقاء.</p>
+
+<h2>🚗 سيارات</h2>
+
+<p>قد المركبات بحرية داخل اللعبة.</p>
+
 </div>
 
 <div class="card">
-<h2>📅 الإصدار القادم</h2>
-<p>Ayoub Fire Alpha 0.1</p>
-</div>
+
+<h2>👮 مهمات</h2>
+
+<p>ساعد الشرطة في حل المشكلات.</p>
 
 </div>
+
+</section>
+
+<footer>
+
+© 2026 Clean Good
+
+</footer>
 
 </body>
 </html>
